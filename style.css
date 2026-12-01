@@ -1,0 +1,12 @@
+body {
+    color: #ffffff;
+    font-family: "Rubik", sans-serif;
+    background-color: rgba(14, 21, 35, 0.94);
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.textbox {
+    background-color: rgba(0, 0, 0, 0.71);
+}
