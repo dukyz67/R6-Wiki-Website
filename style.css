@@ -29,13 +29,19 @@ a:visited {
     padding: 10px;
     border-radius: 20px;
     margin: 5px;
-    border-color: rgba(255, 255, 255, 0.24);
-    border-style: solid;
     text-align: center;
-    display: inline-block;
+    display: inline;
 }
 
 .video {
  background-color: rgba(0, 0, 0, 0.79);
     border-radius: 20px;
 }
+
+.container {
+width: 90%; /* fluid: uses most of the screen */
+max-width: 1000px; 
+margin: 0 auto; 
+box-sizing: border-box;
+}
+
